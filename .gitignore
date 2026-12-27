@@ -1,0 +1,10 @@
+/target/
+/runtime/
+/SlovoLocal/
+/incoming/
+*.exe
+*.part
+*.tmp
+settings.txt
+python.txt
+__pycache__/
