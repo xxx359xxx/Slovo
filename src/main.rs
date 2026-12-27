@@ -89,10 +89,7 @@ impl Worker {
         } else {
             std::env::current_exe().ok()?.parent()?.to_owned()
         };
-        let python = dir.join("runtime/python.exe");
-        let mut c = Command::new(python)
-            .arg("-I")
-            .arg(dir.join("engine.py"))
+        let mut c = Command::new(dir.join("SlovoEngine.exe"))
             .creation_flags(0x08000000)
             .stdin(Stdio::piped())
             .stdout(Stdio::piped())
